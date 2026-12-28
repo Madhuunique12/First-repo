@@ -1,2 +1,2 @@
 def welcome():
-    print("Welcome to Azure DevOps")
+    print("Welcome to Python")
